@@ -3,7 +3,7 @@ name: Metrics
 
 on:
   schedule:
-    - cron: "0 4 * * *"
+    - cron: "0 */6 * * *"
   workflow_dispatch:
 
 concurrency:
@@ -25,11 +25,13 @@ jobs:
           template: classic
           base: header, activity, community, repositories, metadata
           config_display: large
+          config_padding: 2%, 3%
           config_timezone: Asia/Kolkata
           plugin_languages: yes
           plugin_languages_analysis_timeout: 15
           plugin_languages_categories: markup, programming
           plugin_languages_colors: github
+          plugin_languages_ignored: smali
           plugin_languages_limit: 8
           plugin_languages_recent_categories: markup, programming
           plugin_languages_recent_days: 14
@@ -37,16 +39,19 @@ jobs:
           plugin_languages_sections: most-used
           plugin_languages_threshold: 0%
           plugin_topics: yes
-          plugin_topics_mode: starred
+          plugin_topics_mode: mastered
           plugin_topics_sort: stars
           plugin_topics_limit: 12
           plugin_stars: yes
           plugin_stars_limit: 4
           extras_css: |
-            svg { font-size: 17px !important; }
-            h1 { font-size: 24px !important; }
-            h2 { font-size: 19px !important; }
-            h3 { font-size: 17px !important; }
-            .repository .description, .repository .infos { font-size: 15px !important; }
+            svg { font-size: 15px !important; line-height: 1.45 !important; }
+            h1 { font-size: 24px !important; margin-bottom: 8px !important; }
+            h2 { font-size: 19px !important; font-weight: 600 !important; margin-top: 16px !important; margin-bottom: 8px !important; padding-bottom: 4px !important; border-bottom: 1px solid rgba(128, 128, 128, 0.25) !important; }
+            h3 { font-size: 16px !important; font-weight: 600 !important; margin-top: 10px !important; margin-bottom: 6px !important; }
+            section { margin-bottom: 10px !important; }
+            .topics { gap: 6px !important; margin-top: 4px !important; }
+            .repository { margin-bottom: 8px !important; }
+            .repository .description, .repository .infos { font-size: 14px !important; }
             .repository .name span:last-child { font-size: 12px !important; }
-            footer { font-size: 12px !important; }
+            footer { font-size: 12px !important; margin-top: 12px !important; }
