@@ -55,3 +55,22 @@ jobs:
             .repository .description, .repository .infos { font-size: 14px !important; }
             .repository .name span:last-child { font-size: 12px !important; }
             footer { font-size: 12px !important; margin-top: 12px !important; }
+      - uses: lowlighter/metrics@latest
+        with:
+          token: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
+          user: varunagarwal-pro
+          filename: assets/github-topics-starred.svg
+          template: classic
+          base: ""
+          config_display: large
+          config_padding: 2%, 3%
+          config_timezone: Asia/Kolkata
+          plugin_topics: yes
+          plugin_topics_mode: starred
+          plugin_topics_sort: stars
+          plugin_topics_limit: 12
+          extras_css: |
+            svg { font-size: 15px !important; line-height: 1.45 !important; }
+            h2 { font-size: 19px !important; font-weight: 600 !important; margin-top: 8px !important; margin-bottom: 8px !important; padding-bottom: 4px !important; border-bottom: 1px solid rgba(128, 128, 128, 0.25) !important; }
+            .topics { gap: 6px !important; margin-top: 4px !important; }
+            footer { font-size: 12px !important; margin-top: 12px !important; }

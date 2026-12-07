@@ -89,6 +89,7 @@ Early adopter of Microsoft's **WinUI 3 / Windows App SDK** and **.NET 10 NativeA
 
 <div align="center">
   <a href="https://github.com/varunagarwal-pro#-github-metrics"><img src="assets/github-metrics.svg" alt="GitHub activity, language breakdown, and repository metrics for varunagarwal-pro" width="100%" /></a>
+  <a href="https://github.com/varunagarwal-pro#-github-metrics"><img src="assets/github-topics-starred.svg" alt="Starred GitHub topics for varunagarwal-pro" width="100%" /></a>
 </div>
 
 ## 🧠 Engineering Principles
