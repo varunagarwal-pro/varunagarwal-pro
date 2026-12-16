@@ -127,3 +127,8 @@ For the full career journey, additional case studies, and professional backgroun
 *Leadership grounded in execution. Systems designed for the real world.*
 
 </div>
+
+## Developers & Co-Developers
+
+- **Developer:** Varun Agarwal ([@varunagarwal-pro](https://github.com/varunagarwal-pro))
+- **Co-Developers:** Gemini, Claude, GitHub Copilot
