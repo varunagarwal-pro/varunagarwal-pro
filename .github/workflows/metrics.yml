@@ -17,7 +17,7 @@ jobs:
   github-metrics:
     runs-on: ubuntu-latest
     steps:
-      - uses: lowlighter/metrics@latest
+      - uses: lowlighter/metrics@65836723097537a54cd8eb90f61839426b4266b6 # v3.34
         with:
           token: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
           user: varunagarwal-pro
@@ -55,7 +55,7 @@ jobs:
             .repository .description, .repository .infos { font-size: 14px !important; }
             .repository .name span:last-child { font-size: 12px !important; }
             footer { font-size: 12px !important; margin-top: 12px !important; }
-      - uses: lowlighter/metrics@latest
+      - uses: lowlighter/metrics@65836723097537a54cd8eb90f61839426b4266b6 # v3.34
         with:
           token: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
           user: varunagarwal-pro
