@@ -81,16 +81,33 @@ Early adopter of Microsoft's **WinUI 3 / Windows App SDK**, **.NET 10 (WPF & Nat
 | 📈 **AstraQuant** *(Private)* | Multi-tenant algorithmic trading & research platform (OpenAlgo `2.0.4.4` fork) with 40 broker plugins, AES-256-GCM vault, single order choke & kill switch, and staged AI/MCP autonomy | `Python · FastAPI · React 19 · DuckDB` |
 
 ### 🤝 Upstream & Open-Source Highlights
-- **OmniSkillsCraft (`varunagarwal-pro/OmniSkillsCraft`):** Synthesizes **SuperPowers**, **Agent Skills** (Addy Osmani), **Skills** (Matt Pocock), and custom engineering skills into **72 deduplicated skills / 19 merged workflows / 8 packs** — one skill per job, with ability-level provenance (`recipes/abilities/`), trigger & donor `evals/`, zero-clone `npx` installer across major AI coding agents, zero telemetry, and optional binding protocols (`--protocols`) and pre-tool guards (`--guards`).
-- **VSLayoutStudio (`varunagarwal-pro/VSLayoutStudio`):** First-party Apache-2.0 64-bit `.NET 10` WPF + CLI tool for Visual Studio offline layouts with live `.vsman` catalog discovery, drift migration, rollback snapshots, redacted support bundles, and automated single-`.zip` GitHub Releases (SignPath-ready).
+
+| Project | Type | Highlight |
+|---|---|---|
+| **[OmniSkillsCraft](https://github.com/varunagarwal-pro/OmniSkillsCraft)** | First-party · MIT | 72 deduplicated AI agent skills (19 merged, 8 packs) with provenance, evals & zero-clone `npx` install |
+| **[VSLayoutStudio](https://github.com/varunagarwal-pro/VSLayoutStudio)** | First-party · Apache-2.0 | Live `.vsman` catalog discovery, drift migration, rollback snapshots & single-zip `.NET 10` releases |
+| **[FluentNet](https://github.com/varunagarwal-pro/FluentNet)** | First-party | Dual-head `.NET 10` WinUI 3 + WPF network optimizer with zero PowerShell spawns & JSON rollback |
+| **[Technitium-WebUI](https://github.com/byGarcia/technitium-console)** | Upstream PRs merged | **PR #37** (chart toggle) & **PR #38** (display time zone) released in `v1.4.4`, plus WCAG 4.5:1 polish |
+| **[FluentCleaner](https://github.com/varunagarwal-pro/FluentCleaner)** | Fork | Added Restart Manager **File Locksmith**, SQLite `VACUUM`, cookie manager scaling & NativeAOT fixes |
+| **[FreeFileSync](https://github.com/varunagarwal-pro/FreeFileSync)** | Portable fork | Native Win32 layer, OneDrive hydration, VSS locked-file copy & 4-zone upstream isolation |
+| **[Technitium-DNSServer](https://github.com/varunagarwal-pro/Technitium-DNSServer)** | Fork | Added `DnsRequestContext` & standalone test harnesses for multi-cloud DNS clusters |
+| **Android TV & DNS** | Fork suite | Leanback D-Pad, VAST ad-defusal & CI/CD across **StreamShield**, **Blokada-TV** & **SmartTube** |
+
+<details>
+<summary><sub>📋 Full technical details</sub></summary>
+
+- **OmniSkillsCraft (`varunagarwal-pro/OmniSkillsCraft`):** Synthesizes SuperPowers, Agent Skills (Addy Osmani), Skills (Matt Pocock), and custom engineering skills — one skill per job, with `recipes/abilities/` provenance, trigger/donor `evals/`, zero telemetry, and optional `--protocols` / `--guards`.
+- **VSLayoutStudio (`varunagarwal-pro/VSLayoutStudio`):** 64-bit `.NET 10` WPF + CLI for Visual Studio offline layouts with live `.vsman` catalog discovery, drift migration, rollback snapshots, redacted support bundles, and automated single-`.zip` GitHub Releases (SignPath-ready).
 - **FreeFileSync Portable Fork (`varunagarwal-pro/FreeFileSync`):** 64-bit portable fork (GPLv3 + AGPLv3 combined work) adding a sovereign native Win32 portability layer, OneDrive placeholder hydration, Windows VSS locked-file copy, parallel zero-copy engine, and 4-Zone upstream isolation.
 - **FluentNet (`varunagarwal-pro/FluentNet`):** Original dual-head 64-bit network optimizer (`.NET 10` WinUI 3 NativeAOT + `.NET 4.8` WPF + CLI) with zero PowerShell spawns, DNS resolver benchmarking, and JSON rollback snapshots.
-- **FluentCleaner (`builtbybel/FluentCleaner` fork):** Engineered Restart Manager **File Locksmith** unlock/exclusion workflows, SQLite `VACUUM` compaction, cookie manager scaling, debounced search, and NativeAOT `CsWinRT` compatibility fixes.
+- **FluentCleaner (`builtbybel/FluentCleaner` fork):** Engineered Restart Manager File Locksmith unlock/exclusion workflows, SQLite `VACUUM` compaction, cookie manager scaling, debounced search, and NativeAOT `CsWinRT` compatibility fixes.
 - **Technitium-DNSServer (`varunagarwal-pro/Technitium-DNSServer` fork):** Added `DnsRequestContext` and standalone test harnesses for `DnsServerCore` and `AdvancedBlockingApp`, powering Sentinel Labs' multi-cloud encrypted DNS clusters.
-- **Technitium-WebUI ([`byGarcia/technitium-console`](https://github.com/byGarcia/technitium-console)):** Contributed **PR #37** (dashboard bar/donut breakdown switch) and **PR #38** (opt-in display time zone & heatmap fixes), both merged upstream and released in `v1.4.4`, plus WCAG 4.5:1 theme contrast polish and profile selector fixes.
-- **Android TV & DNS Forks:** Maintaining Leanback D-Pad, VAST ad-defusal, and CI/CD enhancements across **StreamShield**, **Blokada-TV**, **SmartTube**, and **Technitium-DNSServer**.
+- **Technitium-WebUI (`byGarcia/technitium-console`):** Contributed PR #37 (dashboard bar/donut breakdown switch) and PR #38 (opt-in display time zone & heatmap fixes), both merged upstream and released in `v1.4.4`, plus WCAG 4.5:1 theme contrast polish and profile selector fixes.
+- **Android TV & DNS Forks:** Maintaining Leanback D-Pad, VAST ad-defusal, and CI/CD enhancements across StreamShield, Blokada-TV, SmartTube, and Technitium-DNSServer.
 
-> Some repositories are forks or adaptations of upstream projects. Their individual READMEs and licenses identify the relevant origin and attribution.
+</details>
+
+<sub>Some repositories are forks or adaptations of upstream projects; individual READMEs and licenses identify the relevant origin and attribution.</sub>
 
 ---
 
