@@ -51,7 +51,7 @@ Cross-functional program delivery, global supplier readiness, auditability, regu
 Workflow automation, ERP-connected processes, reporting, scripting, and reducing repetitive manual work.
 
 ### 🤖 AI & Agentic Engineering
-Practical LLM workflows, AI coding assistants, reusable agent skills, and AI-enabled knowledge and compliance systems.
+Practical LLM workflows, AI coding assistants, reusable agent skills, and AI-enabled knowledge and compliance systems — including **[OmniSkillsCraft](https://github.com/varunagarwal-pro/OmniSkillsCraft)** (unified 72-skill catalog) and **[StealthBrowser-MCP](https://github.com/varunagarwal-pro/StealthBrowser-MCP)**.
 
 ### ☁️ Systems & Infrastructure
 Self-hosted services, DNS operations, secure network design, multi-node administration, and infrastructure automation.
@@ -65,36 +65,34 @@ Early adopter of Microsoft's **WinUI 3 / Windows App SDK**, **.NET 10 (WPF & Nat
 
 | Project | What It Does | Stack / Focus |
 |---|---|---|
-| ⚡ **[FluentNet](https://github.com/varunagarwal-pro/FluentNet)** | Clean-room 64-bit Windows 10/11 TCP/IP & DNS optimizer with native CIM/Registry writes, live RX/TX sparklines, and 1-click rollback | `C# · .NET 10 · WinUI 3 · WPF` |
-| 🧰 **[VSLayoutStudio](https://github.com/varunagarwal-pro/VSLayoutStudio)** | 64-bit Windows GUI + CLI for Visual Studio offline layouts with live `.vsman` catalog discovery, drift migration, `--clean` pruning, and Apache-2.0 single-`.zip` releases | `C# · .NET 10 · WPF · CLI` |
-| 🔄 **[FreeFileSync](https://github.com/varunagarwal-pro/FreeFileSync)** *(Portable Fork)* | 64-bit portable Linux/Windows fork with native Win32 layer, OneDrive hydration, VSS locked-file copy, parallel zero-copy engine, and Fluent 2 UI overlays | `C++26 · Win32 · wxWidgets 3.3` |
-| 🌐 **[Technitium-WebUI](https://github.com/varunagarwal-pro/Technitium-WebUI)** | Zero-backend admin console for Technitium DNS — upstream PR #37 & #38 merged and released in `v1.4.4`, plus WCAG 4.5:1 theme polish | `TypeScript · DNS Ops` |
-| 🛡️ **[Technitium-DNSServer](https://github.com/varunagarwal-pro/Technitium-DNSServer)** *(Fork)* | Custom DNS server fork adding `DnsRequestContext` and standalone `DnsServerCore` / `AdvancedBlockingApp` test harnesses | `C# · .NET · DNS Security` |
-| 🛰️ **[Technitium-DNS-Companion](https://github.com/varunagarwal-pro/Technitium-DNS-Companion)** | Multi-node DNS companion for query-log analysis, domain controls, scheduling, and alerts | `DNS · Operational Tooling` |
-| 🧹 **[FluentCleaner](https://github.com/varunagarwal-pro/FluentCleaner)** | WinUI 3 Windows cleaner — contributed File Locksmith (Restart Manager), SQLite `VACUUM`, cookie manager, and NativeAOT fixes | `C# · .NET 10 · WinUI 3` |
-| 🛸 **[SentinelOrbit](https://github.com/varunagarwal-pro/SentinelOrbit)** | Parallel sharded fleet upstream sync engine with event-chained full-account GitHub Actions cache & run pruning and Telegram digests | `CI/CD · Automation · Security` |
-| 🛡️ **WinSentinel** *(Private)* | Windows Workstation Security Suite (`Core/` SYSTEM service + WPF manager) and `Auto_Unattend/` unattended setup payload | `C# · .NET 4.8 · WPF · Security` |
-| 🤖 **[StealthBrowser-MCP](https://github.com/varunagarwal-pro/StealthBrowser-MCP)** | Stealth browser automation for AI agents over MCP and Chrome DevTools Protocol | `AI Agents · MCP · CDP` |
 | 🧰 **[OmniSkillsCraft](https://github.com/varunagarwal-pro/OmniSkillsCraft)** | Unified catalog of **72 skills** (**19 merged**, 8 packs) synthesizing SuperPowers, Addy Osmani, Matt Pocock, and custom engineering skills — one skill per job with zero-clone `npx` install | `AI Agents · Skill Synthesis · MIT` |
 | 🧠 **[AgentSkills-AddyOsmani](https://github.com/varunagarwal-pro/AgentSkills-AddyOsmani)** · **[MattPocock](https://github.com/varunagarwal-pro/AgentSkills-MattPocock)** | Production-grade, reusable engineering workflows and skills for AI coding agents | `Agentic Workflows` |
+| 🧰 **[VSLayoutStudio](https://github.com/varunagarwal-pro/VSLayoutStudio)** | 64-bit Windows GUI + CLI for Visual Studio offline layouts with live `.vsman` catalog discovery, drift migration, `--clean` pruning, and Apache-2.0 single-`.zip` releases | `C# · .NET 10 · WPF · CLI` |
+| ⚡ **[FluentNet](https://github.com/varunagarwal-pro/FluentNet)** | Clean-room 64-bit Windows 10/11 TCP/IP & DNS optimizer with native CIM/Registry writes, live RX/TX sparklines, and 1-click rollback | `C# · .NET 10 · WinUI 3 · WPF` |
+| 🛸 **[SentinelOrbit](https://github.com/varunagarwal-pro/SentinelOrbit)** | Parallel sharded fleet upstream sync engine with event-chained full-account GitHub Actions cache & run pruning and Telegram digests | `CI/CD · Automation · Security` |
+| 🤖 **[StealthBrowser-MCP](https://github.com/varunagarwal-pro/StealthBrowser-MCP)** | Stealth browser automation for AI agents over MCP and Chrome DevTools Protocol | `AI Agents · MCP · CDP` |
 | 🧵 **[ZigZagEmbroidery](https://github.com/varunagarwal-pro/ZigZagEmbroidery)** | Open-source SVG-to-machine-embroidery editor with AI agent creation via MCP | `Desktop · AI / MCP` |
+| 🛡️ **WinSentinel** *(Private)* | Windows Workstation Security Suite (`Core/` SYSTEM service + WPF manager) and `Auto_Unattend/` unattended setup payload | `C# · .NET 4.8 · WPF · Security` |
 | 📈 **AstraQuant** *(Private)* | Multi-tenant algorithmic trading & research platform (OpenAlgo `2.0.4.4` fork) with 40 broker plugins, AES-256-GCM vault, single order choke & kill switch, and staged AI/MCP autonomy | `Python · FastAPI · React 19 · DuckDB` |
 
 ### 🤝 Upstream & Open-Source Highlights
 
 | Project | Type | Highlight |
 |---|---|---|
-| **[OmniSkillsCraft](https://github.com/varunagarwal-pro/OmniSkillsCraft)** | First-party · MIT | 72 deduplicated AI agent skills (19 merged, 8 packs) with provenance, evals & zero-clone `npx` install |
-| **[VSLayoutStudio](https://github.com/varunagarwal-pro/VSLayoutStudio)** | First-party · Apache-2.0 | Live `.vsman` catalog discovery, drift migration, rollback snapshots & single-zip `.NET 10` releases |
-| **[FluentNet](https://github.com/varunagarwal-pro/FluentNet)** | First-party | Dual-head `.NET 10` WinUI 3 + WPF network optimizer with zero PowerShell spawns & JSON rollback |
 | **[Technitium-WebUI](https://github.com/byGarcia/technitium-console)** | Upstream PRs merged | **PR #37** (chart toggle) & **PR #38** (display time zone) released in `v1.4.4`, plus WCAG 4.5:1 polish |
 | **[FluentCleaner](https://github.com/varunagarwal-pro/FluentCleaner)** | Fork | Added Restart Manager **File Locksmith**, SQLite `VACUUM`, cookie manager scaling & NativeAOT fixes |
 | **[FreeFileSync](https://github.com/varunagarwal-pro/FreeFileSync)** | Portable fork | Native Win32 layer, OneDrive hydration, VSS locked-file copy & 4-zone upstream isolation |
 | **[Technitium-DNSServer](https://github.com/varunagarwal-pro/Technitium-DNSServer)** | Fork | Added `DnsRequestContext` & standalone test harnesses for multi-cloud DNS clusters |
+| **[Technitium-DNS-Companion](https://github.com/varunagarwal-pro/Technitium-DNS-Companion)** | DNS Ops | Multi-node companion for query-log analysis, domain controls, scheduling & alerts |
 | **Android TV & DNS** | Fork suite | Leanback D-Pad, VAST ad-defusal & CI/CD across **StreamShield**, **Blokada-TV** & **SmartTube** |
 
 <details>
-<summary><sub>📋 Full technical details</sub></summary>
+<summary><sub>📋 Full technical details &amp; OmniSkillsCraft quick start</sub></summary>
+
+```bash
+# Zero-clone install (Claude Code, Codex, Copilot, Cursor, Gemini CLI, Antigravity & more)
+npx github:varunagarwal-pro/OmniSkillsCraft install --tool claude --project /path/to/project
+```
 
 - **OmniSkillsCraft (`varunagarwal-pro/OmniSkillsCraft`):** Synthesizes SuperPowers, Agent Skills (Addy Osmani), Skills (Matt Pocock), and custom engineering skills — one skill per job, with `recipes/abilities/` provenance, trigger/donor `evals/`, zero telemetry, and optional `--protocols` / `--guards`.
 - **VSLayoutStudio (`varunagarwal-pro/VSLayoutStudio`):** 64-bit `.NET 10` WPF + CLI for Visual Studio offline layouts with live `.vsman` catalog discovery, drift migration, rollback snapshots, redacted support bundles, and automated single-`.zip` GitHub Releases (SignPath-ready).
